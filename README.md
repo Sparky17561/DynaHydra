@@ -48,7 +48,7 @@ Here are some snapshots of DynaHydra in action:
 
 Here’s how DynaHydra works under the hood:
 
-![System Architecture](assets/systemarchitecture.jpg)
+![System Architecture](assets/systemarchitecture.png)
 
 **Flow:**  
 1. User Signup/Login →  
